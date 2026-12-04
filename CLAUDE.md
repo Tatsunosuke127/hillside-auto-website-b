@@ -15,7 +15,7 @@
 
 ## 公開URL
 
-- 本番: https://hillside-auto.vercel.app
+- 本番: https://www.hillside-auto.com（2026年12月に .jp から変更。.jp と hillside-auto.vercel.app は転送）
 - GitHub: https://github.com/Tatsunosuke127/hillside-auto-website-b
 - リモート: origin/main
 
