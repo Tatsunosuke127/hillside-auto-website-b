@@ -9,13 +9,13 @@
 2. `git add -A`
 3. `git commit -m "<変更内容>"`
 4. `git push`
-5. ユーザーに「1〜2分後に https://hillside-auto.vercel.app に反映されます」と伝える
+5. ユーザーに「1〜2分後に https://www.hillside-auto.com に反映されます」と伝える
 
 ユーザーが個別にcommit/pushを依頼する必要はありません。**自動で実行**してください。
 
 ## 公開URL
 
-- 本番: https://www.hillside-auto.com（2026年12月に .jp から変更。.jp と hillside-auto.vercel.app は転送）
+- 本番: https://www.hillside-auto.com（2026年12月5日に .jp から変更。hillside-auto.com・hillside-auto.jp・www.hillside-auto.jp は www.hillside-auto.com へ308転送）
 - GitHub: https://github.com/Tatsunosuke127/hillside-auto-website-b
 - リモート: origin/main
 
