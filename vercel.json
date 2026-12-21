@@ -146,7 +146,12 @@
       "permanent": true
     },
     {
-      "source": "/info/:path*",
+      "source": "/info/",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/info/(.+)",
       "destination": "/services.html",
       "permanent": true
     },
@@ -156,7 +161,12 @@
       "permanent": true
     },
     {
-      "source": "/sale/:path*",
+      "source": "/sale/",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/sale/(.+)",
       "destination": "/services.html",
       "permanent": true
     },
@@ -166,7 +176,12 @@
       "permanent": true
     },
     {
-      "source": "/news/:path*",
+      "source": "/news/",
+      "destination": "/works.html",
+      "permanent": true
+    },
+    {
+      "source": "/news/(.+)",
       "destination": "/works.html",
       "permanent": true
     },
@@ -176,7 +191,12 @@
       "permanent": true
     },
     {
-      "source": "/company/:path*",
+      "source": "/company/",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/company/(.+)",
       "destination": "/about.html",
       "permanent": true
     },
@@ -186,7 +206,12 @@
       "permanent": true
     },
     {
-      "source": "/access/:path*",
+      "source": "/access/",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/access/(.+)",
       "destination": "/about.html",
       "permanent": true
     }
