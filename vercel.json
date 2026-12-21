@@ -1,6 +1,144 @@
 {
   "redirects": [
-    { "source": "/for-foreigners.html", "destination": "/english.html", "permanent": true },
-    { "source": "/for-foreigners", "destination": "/english.html", "permanent": true }
+    {
+      "source": "/for-foreigners.html",
+      "destination": "/english.html",
+      "permanent": true
+    },
+    {
+      "source": "/for-foreigners",
+      "destination": "/english.html",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/contact.html",
+      "permanent": true
+    },
+    {
+      "source": "/english",
+      "destination": "/english.html",
+      "permanent": true
+    },
+    {
+      "source": "/english/",
+      "destination": "/english.html",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html",
+      "permanent": true
+    },
+    {
+      "source": "/faq/",
+      "destination": "/faq.html",
+      "permanent": true
+    },
+    {
+      "source": "/kaitori",
+      "destination": "/kaitori.html",
+      "permanent": true
+    },
+    {
+      "source": "/kaitori/",
+      "destination": "/kaitori.html",
+      "permanent": true
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pricing.html",
+      "permanent": true
+    },
+    {
+      "source": "/pricing/",
+      "destination": "/pricing.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy.html",
+      "permanent": true
+    },
+    {
+      "source": "/sell-your-car",
+      "destination": "/sell-your-car.html",
+      "permanent": true
+    },
+    {
+      "source": "/sell-your-car/",
+      "destination": "/sell-your-car.html",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/shaken",
+      "destination": "/shaken.html",
+      "permanent": true
+    },
+    {
+      "source": "/shaken/",
+      "destination": "/shaken.html",
+      "permanent": true
+    },
+    {
+      "source": "/works",
+      "destination": "/works.html",
+      "permanent": true
+    },
+    {
+      "source": "/works/",
+      "destination": "/works.html",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.htm",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }
