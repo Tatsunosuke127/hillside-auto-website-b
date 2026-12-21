@@ -169,51 +169,6 @@
       "source": "/sale/(.+)",
       "destination": "/services.html",
       "permanent": true
-    },
-    {
-      "source": "/news",
-      "destination": "/works.html",
-      "permanent": true
-    },
-    {
-      "source": "/news/",
-      "destination": "/works.html",
-      "permanent": true
-    },
-    {
-      "source": "/news/(.+)",
-      "destination": "/works.html",
-      "permanent": true
-    },
-    {
-      "source": "/company",
-      "destination": "/about.html",
-      "permanent": true
-    },
-    {
-      "source": "/company/",
-      "destination": "/about.html",
-      "permanent": true
-    },
-    {
-      "source": "/company/(.+)",
-      "destination": "/about.html",
-      "permanent": true
-    },
-    {
-      "source": "/access",
-      "destination": "/about.html",
-      "permanent": true
-    },
-    {
-      "source": "/access/",
-      "destination": "/about.html",
-      "permanent": true
-    },
-    {
-      "source": "/access/(.+)",
-      "destination": "/about.html",
-      "permanent": true
     }
   ]
 }
