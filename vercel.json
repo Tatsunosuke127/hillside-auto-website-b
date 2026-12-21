@@ -139,6 +139,56 @@
       "source": "/home",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/info",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/info/:path*",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/sale",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/sale/:path*",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/news",
+      "destination": "/works.html",
+      "permanent": true
+    },
+    {
+      "source": "/news/:path*",
+      "destination": "/works.html",
+      "permanent": true
+    },
+    {
+      "source": "/company",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/company/:path*",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/access",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/access/:path*",
+      "destination": "/about.html",
+      "permanent": true
     }
   ]
 }
