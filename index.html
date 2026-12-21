@@ -1161,6 +1161,27 @@
       .location__info { padding-top: 40px; padding-bottom: 40px; }
       .ft { padding-top: 48px; }
     }
+
+    /* ASK — three equal ways to get in touch (LINE / phone / form) */
+    .ask { max-width: 1200px; margin: 0 auto; padding: 8px 40px 72px; }
+    .ask--in { max-width: 900px; padding: 48px 0 0; }
+    .ask__lead { font-family: var(--font-serif); font-size: 20px; line-height: 1.7; font-weight: 400; margin: 0; }
+    .ask__sub { font-size: 14px; line-height: 1.85; color: var(--gray-600); margin: 8px 0 0; }
+    .ask__btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+    .ask__btn {
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      min-height: 56px; padding: 12px 16px;
+      border: 1px solid var(--black); color: var(--black); background: transparent;
+      font-size: 14px; font-weight: 500; letter-spacing: 0.04em; text-decoration: none;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+    .ask__btn:hover { background: var(--black); color: var(--white); }
+    @media (max-width: 767px) {
+      .ask { padding: 0 24px 48px; }
+      .ask--in { padding: 36px 0 0; }
+      .ask__lead { font-size: 18px; }
+      .ask__btns { grid-template-columns: 1fr; }
+    }
   </style>
   <link rel="stylesheet" href="css/works.css">
 </head>
@@ -1387,6 +1408,17 @@
             <p data-lang-en>If additional work is needed, we always discuss and explain it first.</p>
           </div>
         </div>
+        <div class="ask ask--in">
+          <p class="ask__lead" data-lang-ja>ご自身のお車だといくらになるか、無料でお調べします。</p>
+          <p class="ask__lead" data-lang-en>Tell us your car and we'll work out the cost, free of charge.</p>
+          <p class="ask__sub" data-lang-ja>ご都合のよい方法でどうぞ。</p>
+          <p class="ask__sub" data-lang-en>Use whichever is easiest for you.</p>
+          <div class="ask__btns">
+            <a class="ask__btn" href="https://lin.ee/sTd3oIR" target="_blank" rel="noopener"><span data-lang-ja>LINEで相談</span><span data-lang-en>Chat on LINE</span></a>
+            <a class="ask__btn" href="tel:045-641-3307"><span data-lang-ja>電話する 045-641-3307</span><span data-lang-en>Call 045-641-3307</span></a>
+            <a class="ask__btn" href="contact.html"><span data-lang-ja>フォームで問い合わせ</span><span data-lang-en>Contact form</span></a>
+          </div>
+        </div>
       </section>
 
     <!-- WORKS — latest three real jobs, rendered from works.json by js/works.js -->
@@ -1503,6 +1535,19 @@
         <span data-lang-ja>よくある質問を見る</span>
         <span data-lang-en>See the Q&amp;A</span>
       </a>
+    </section>
+
+    <!-- ASK — closing contact options -->
+    <section class="ask fi">
+          <p class="ask__lead" data-lang-ja>ご相談・お見積もりは無料です。</p>
+          <p class="ask__lead" data-lang-en>Questions and estimates are free.</p>
+          <p class="ask__sub" data-lang-ja>ご都合のよい方法でどうぞ。</p>
+          <p class="ask__sub" data-lang-en>Use whichever is easiest for you.</p>
+          <div class="ask__btns">
+            <a class="ask__btn" href="https://lin.ee/sTd3oIR" target="_blank" rel="noopener"><span data-lang-ja>LINEで相談</span><span data-lang-en>Chat on LINE</span></a>
+            <a class="ask__btn" href="tel:045-641-3307"><span data-lang-ja>電話する 045-641-3307</span><span data-lang-en>Call 045-641-3307</span></a>
+            <a class="ask__btn" href="contact.html"><span data-lang-ja>フォームで問い合わせ</span><span data-lang-en>Contact form</span></a>
+          </div>
     </section>
 
     <!-- LOCATION -->
