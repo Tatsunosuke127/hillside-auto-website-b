@@ -36,6 +36,9 @@
     try {
       var jst = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
       var open = jst.getDay() >= 1 && jst.getDay() <= 6 && jst.getHours() >= 9 && jst.getHours() < 18;
+      // Year-end closure: 27 Dec 2026 to 3 Jan 2027 (Japan time)
+      var ymd = jst.getFullYear() * 10000 + (jst.getMonth() + 1) * 100 + jst.getDate();
+      if (ymd >= 20261227 && ymd <= 20270103) open = false;
       if (!open) dot.classList.add('stick-cta__dot--closed');
     } catch (e) { /* keep default */ }
   }
