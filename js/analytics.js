@@ -5,6 +5,7 @@
      phone_tap      tel: links
      line_tap       LINE (lin.ee) links
      booking_click  TimeRex booking links
+     stock_click    links to the cars in stock (Goo-net shop page)
      scroll_25 / scroll_50 / scroll_75 / scroll_100
    contact_form_sent is sent from js/form.js only after a successful submit.
    No names, e-mails or message text are ever sent.
@@ -33,6 +34,7 @@
     if (/^tel:/i.test(href)) send('phone_tap', { link_location: where(a) });
     else if (/lin\.ee\//i.test(href)) send('line_tap', { link_location: where(a) });
     else if (/timerex\.net\//i.test(href)) send('booking_click', { link_location: where(a), link_url: href });
+    else if (/goo-net\.com\/usedcar_shop\//i.test(href)) send('stock_click', { link_location: where(a) });
   }, true);
 
   // Scroll depth: each mark once per page view

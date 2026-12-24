@@ -633,13 +633,18 @@
     }
     .expertise__cta {
       margin-top: 56px; text-align: center;
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
     }
+    /* Second button: cars in stock (outline, so "view all" stays the main one) */
+    .expertise__cta a.expertise__cta--stock { background: var(--white); color: var(--black); }
+    .expertise__cta a.expertise__cta--stock::before { background: var(--black); }
+    .expertise__cta a.expertise__cta--stock:hover { color: var(--white); }
     .expertise__cta a {
       position: relative; overflow: hidden;
       display: inline-flex; align-items: center; gap: 14px;
       font-size: 12px; font-weight: 500; letter-spacing: 0.2em;
       text-transform: uppercase; background: var(--black); color: var(--white);
-      padding: 18px 40px; min-width: 200px; justify-content: center;
+      padding: 18px 40px; min-width: 220px; justify-content: center;
       transition: color 0.4s var(--ease);
     }
     .expertise__cta a::before {
@@ -1336,6 +1341,10 @@
       <div class="expertise__cta">
         <a href="services.html">
           <span data-lang-ja>すべて見る</span><span data-lang-en>All in English. View All</span>
+          <span class="expertise__cta__line"></span>
+        </a>
+        <a href="https://www.goo-net.com/usedcar_shop/0506635/stock.html" target="_blank" rel="noopener" class="expertise__cta--stock">
+          <span data-lang-ja>在庫車を見る</span><span data-lang-en>Cars in Stock</span>
           <span class="expertise__cta__line"></span>
         </a>
       </div>
